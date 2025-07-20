@@ -7,6 +7,6 @@ const reactTargets = [
 	"jsx-hybrid"
 ]
 
-export function isReactTarget(target: TargetIdentifier): boolean {
+export function targetsReact(target: TargetIdentifier): boolean {
 	return reactTargets.includes(target)
 }

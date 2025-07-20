@@ -8,6 +8,6 @@ const nodeTargets = [
 	"jsx-hybrid"
 ]
 
-export function isNodeTarget(target: TargetIdentifier): boolean {
+export function targetsNode(target: TargetIdentifier): boolean {
 	return nodeTargets.includes(target)
 }

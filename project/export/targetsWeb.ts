@@ -8,6 +8,6 @@ const webTargets = [
 	"jsx-hybrid"
 ]
 
-export function isWebTarget(target: TargetIdentifier): boolean {
+export function targetsWeb(target: TargetIdentifier): boolean {
 	return webTargets.includes(target)
 }
